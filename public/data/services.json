@@ -1,0 +1,268 @@
+[
+  {
+    "id": 1, "category": "Governance & Policy", "name": "Shadow AI risk assessment",
+    "description": "Structured onsite audit across all six risk domains. Delivers written risk report and prioritized recommendation roadmap.",
+    "setupPrice": { "low": 1500, "high": 4500 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "gov": 0, "vis": 0, "data": 0, "comp": 0, "ir": 0 }
+  },
+  {
+    "id": 2, "category": "Governance & Policy", "name": "AI acceptable use policy development",
+    "description": "Draft, finalize, and communicate a written AI acceptable use policy tailored to industry and regulatory requirements. Includes employee acknowledgment template.",
+    "setupPrice": { "low": 800, "high": 2500 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "gov": 30 }
+  },
+  {
+    "id": 3, "category": "Governance & Policy", "name": "AI tool evaluation & approval service",
+    "description": "Structured evaluation of requested AI tools against security, privacy, and compliance criteria.",
+    "setupPrice": { "low": 300, "high": 800 }, "monthlyPrice": null,
+    "deliveryModel": "Per request", "priority": "High",
+    "triggers": { "gov": 25 }
+  },
+  {
+    "id": 4, "category": "Governance & Policy", "name": "AI governance program — ongoing advisory",
+    "description": "Monthly vCISO-style retainer: policy maintenance, regulatory monitoring, quarterly tool inventory review.",
+    "setupPrice": { "low": 500, "high": 1000 }, "monthlyPrice": { "low": 500, "high": 1500 },
+    "deliveryModel": "Monthly retainer", "priority": "High",
+    "triggers": { "gov": 40 }
+  },
+  {
+    "id": 5, "category": "Governance & Policy", "name": "AI vendor due diligence",
+    "description": "Security and compliance review of AI vendor contracts, DPAs, subprocessor lists, and privacy policies.",
+    "setupPrice": { "low": 500, "high": 1500 }, "monthlyPrice": null,
+    "deliveryModel": "Per vendor", "priority": "High",
+    "triggers": { "comp": 30 }
+  },
+  {
+    "id": 6, "category": "Discovery & Visibility", "name": "Shadow AI discovery scan",
+    "description": "Point-in-time scan of DNS/firewall logs and endpoint telemetry. Delivers inventory report with risk classification per tool.",
+    "setupPrice": { "low": 750, "high": 2000 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "vis": 20 }
+  },
+  {
+    "id": 7, "category": "Discovery & Visibility", "name": "Continuous AI tool monitoring",
+    "description": "Ongoing discovery of new AI tools on the network. Alerts when new AI apps detected, auto-classifies against approved/unapproved list.",
+    "setupPrice": { "low": 500, "high": 1200 }, "monthlyPrice": { "low": 4, "high": 10 },
+    "deliveryModel": "Per seat/mo", "priority": "Immediate",
+    "triggers": { "vis": 30 }
+  },
+  {
+    "id": 8, "category": "Discovery & Visibility", "name": "SaaS usage intelligence — AI category",
+    "description": "Integration with SSO/identity provider to surface OAuth-connected AI apps, inactive tokens, over-permissioned integrations.",
+    "setupPrice": { "low": 800, "high": 2000 }, "monthlyPrice": { "low": 300, "high": 800 },
+    "deliveryModel": "Managed", "priority": "High",
+    "triggers": { "vis": 40 }
+  },
+  {
+    "id": 9, "category": "Discovery & Visibility", "name": "Employee AI usage survey",
+    "description": "Facilitated anonymous survey to self-report AI tool usage. Surfaces 3–5x more tools than IT-side discovery alone.",
+    "setupPrice": { "low": 400, "high": 1200 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Standard",
+    "triggers": { "vis": 25 }
+  },
+  {
+    "id": 10, "category": "Discovery & Visibility", "name": "BYOD AI risk assessment",
+    "description": "Assessment of personal device usage patterns, MDM enrollment status, and AI tool activity on non-managed endpoints.",
+    "setupPrice": { "low": 600, "high": 1500 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "High",
+    "triggers": { "vis": 35 }
+  },
+  {
+    "id": 11, "category": "Data Security & DLP", "name": "AI-aware DLP deployment",
+    "description": "Configure or deploy DLP with AI tool endpoints in scope. Define blocking rules for PII, financial data, PHI, source code.",
+    "setupPrice": { "low": 1500, "high": 4000 }, "monthlyPrice": { "low": 5, "high": 15 },
+    "deliveryModel": "Per seat/mo", "priority": "Immediate",
+    "triggers": { "data": 25 }
+  },
+  {
+    "id": 12, "category": "Data Security & DLP", "name": "DLP policy tuning — AI category",
+    "description": "Review and optimize existing DLP policies to add AI tool domains and update data classification rules.",
+    "setupPrice": { "low": 800, "high": 2000 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "data": 20 }
+  },
+  {
+    "id": 13, "category": "Data Security & DLP", "name": "DNS/proxy blocking — AI tool categories",
+    "description": "Configure web proxy or DNS filtering to block unapproved AI tool categories. Fastest control to deploy.",
+    "setupPrice": { "low": 400, "high": 1000 }, "monthlyPrice": null,
+    "deliveryModel": "Config service", "priority": "Immediate",
+    "triggers": { "vis": 20, "data": 20 }
+  },
+  {
+    "id": 14, "category": "Data Security & DLP", "name": "Microsoft Purview AI data governance",
+    "description": "Configure Purview for AI data classification, sensitivity label enforcement on Copilot, and audit log retention. Requires M365 E3/E5.",
+    "setupPrice": { "low": 1200, "high": 3500 }, "monthlyPrice": { "low": 400, "high": 1200 },
+    "deliveryModel": "Managed", "priority": "High",
+    "triggers": { "data": 35, "comp": 30 }
+  },
+  {
+    "id": 15, "category": "Data Security & DLP", "name": "AI data flow mapping",
+    "description": "Document all data flows from org systems to AI tools. Produces data flow diagram required by GDPR Art. 30.",
+    "setupPrice": { "low": 1000, "high": 3000 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "High",
+    "triggers": { "comp": 25, "data": 30 }
+  },
+  {
+    "id": 16, "category": "Data Security & DLP", "name": "AI data breach simulation",
+    "description": "Controlled simulation of a shadow AI data submission event to test DLP detection and alerting.",
+    "setupPrice": { "low": 600, "high": 1800 }, "monthlyPrice": null,
+    "deliveryModel": "Annual", "priority": "Standard",
+    "triggers": { "data": 40, "ir": 30 }
+  },
+  {
+    "id": 17, "category": "Compliance & Regulatory", "name": "AI regulatory gap assessment",
+    "description": "Map current AI tool usage against HIPAA, GDPR, CCPA, SOX, GLBA, and state-level AI regulations.",
+    "setupPrice": { "low": 1500, "high": 4000 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "comp": 25 }
+  },
+  {
+    "id": 18, "category": "Compliance & Regulatory", "name": "Data Processing Agreement (DPA) review",
+    "description": "Review AI vendor DPAs and BAAs against regulatory requirements. Identify gaps and missing protections.",
+    "setupPrice": { "low": 400, "high": 1200 }, "monthlyPrice": null,
+    "deliveryModel": "Per vendor", "priority": "Immediate",
+    "triggers": { "comp": 30 }
+  },
+  {
+    "id": 19, "category": "Compliance & Regulatory", "name": "HIPAA AI compliance package",
+    "description": "End-to-end HIPAA review: BAA verification, audit trail for PHI, workforce training, risk analysis update.",
+    "setupPrice": { "low": 2500, "high": 6000 }, "monthlyPrice": { "low": 500, "high": 1500 },
+    "deliveryModel": "Package + retainer", "priority": "Immediate",
+    "triggers": { "comp": 40 }
+  },
+  {
+    "id": 20, "category": "Compliance & Regulatory", "name": "GDPR Article 30 — AI record of processing",
+    "description": "Create and maintain the Record of Processing Activities (RoPA) for all AI-related data processing.",
+    "setupPrice": { "low": 800, "high": 2500 }, "monthlyPrice": { "low": 200, "high": 600 },
+    "deliveryModel": "Setup + maintenance", "priority": "High",
+    "triggers": { "comp": 35 }
+  },
+  {
+    "id": 21, "category": "Compliance & Regulatory", "name": "AI audit log & evidence management",
+    "description": "Configure, centralize, and retain audit logs of AI tool interactions for GDPR, HIPAA, and SOX.",
+    "setupPrice": { "low": 1000, "high": 3000 }, "monthlyPrice": { "low": 300, "high": 900 },
+    "deliveryModel": "Managed", "priority": "High",
+    "triggers": { "comp": 30, "data": 30 }
+  },
+  {
+    "id": 22, "category": "Compliance & Regulatory", "name": "AI regulatory monitoring subscription",
+    "description": "Monthly briefing on new AI regulations, enforcement actions, and compliance changes.",
+    "setupPrice": null, "monthlyPrice": { "low": 150, "high": 400 },
+    "deliveryModel": "Subscription", "priority": "Standard",
+    "triggers": { "comp": 20 }
+  },
+  {
+    "id": 23, "category": "Incident Response", "name": "AI incident response plan development",
+    "description": "Create or update IR plan with AI-specific playbooks: shadow AI exposure, vendor breach, AI phishing, deepfakes.",
+    "setupPrice": { "low": 1500, "high": 4000 }, "monthlyPrice": null,
+    "deliveryModel": "One-time", "priority": "Immediate",
+    "triggers": { "ir": 25 }
+  },
+  {
+    "id": 24, "category": "Incident Response", "name": "Shadow AI tabletop exercise",
+    "description": "Facilitated 2–3 hour exercise simulating a shadow AI data exposure event. Tests escalation and communication.",
+    "setupPrice": { "low": 1200, "high": 3000 }, "monthlyPrice": null,
+    "deliveryModel": "Annual", "priority": "High",
+    "triggers": { "ir": 30 }
+  },
+  {
+    "id": 25, "category": "Incident Response", "name": "AI breach notification service",
+    "description": "When exposure occurs: forensic investigation, regulatory notification preparation (HIPAA 60-day, GDPR 72-hour, CCPA).",
+    "setupPrice": { "low": 2000, "high": 8000 }, "monthlyPrice": null,
+    "deliveryModel": "Per incident", "priority": "High",
+    "triggers": { "ir": 35, "comp": 35 }
+  },
+  {
+    "id": 26, "category": "Incident Response", "name": "IR retainer — AI incidents",
+    "description": "Standing retainer for rapid response. Guarantees 4-hour SLA, pre-built playbooks.",
+    "setupPrice": { "low": 500, "high": 1500 }, "monthlyPrice": { "low": 500, "high": 2000 },
+    "deliveryModel": "Monthly retainer", "priority": "Standard",
+    "triggers": { "ir": 30 }
+  },
+  {
+    "id": 27, "category": "Incident Response", "name": "Cyber insurance — AI coverage review",
+    "description": "Review existing cyber policy for AI exclusions and shadow AI coverage gaps.",
+    "setupPrice": { "low": 300, "high": 800 }, "monthlyPrice": null,
+    "deliveryModel": "Annual", "priority": "High",
+    "triggers": { "ir": 25 }
+  },
+  {
+    "id": 28, "category": "Training & Awareness", "name": "Shadow AI awareness training — all staff",
+    "description": "60–90 minute training: what shadow AI is, approved tool list, how to request new tools, how to report incidents.",
+    "setupPrice": { "low": 800, "high": 2500 }, "monthlyPrice": { "low": 3, "high": 8 },
+    "deliveryModel": "Per seat/mo", "priority": "Immediate",
+    "triggers": { "ir": 20, "gov": 20 }
+  },
+  {
+    "id": 29, "category": "Training & Awareness", "name": "Manager AI leadership training",
+    "description": "90-minute session for managers: role in shadow AI prevention, how to respond to employee AI questions.",
+    "setupPrice": { "low": 600, "high": 1800 }, "monthlyPrice": null,
+    "deliveryModel": "Per cohort", "priority": "Immediate",
+    "triggers": { "ir": 35 }
+  },
+  {
+    "id": 30, "category": "Training & Awareness", "name": "IT team AI security training",
+    "description": "Technical training for IT staff: AI-specific threat vectors, discovery tooling, DLP for AI, incident response.",
+    "setupPrice": { "low": 1000, "high": 3000 }, "monthlyPrice": null,
+    "deliveryModel": "Per cohort", "priority": "High",
+    "triggers": { "vis": 30, "data": 30 }
+  },
+  {
+    "id": 31, "category": "Training & Awareness", "name": "Phishing simulation — AI-generated attacks",
+    "description": "Simulated phishing using AI-crafted messages to test employee susceptibility.",
+    "setupPrice": { "low": 400, "high": 1200 }, "monthlyPrice": { "low": 3, "high": 7 },
+    "deliveryModel": "Per seat/mo", "priority": "High",
+    "triggers": { "ir": 25 }
+  },
+  {
+    "id": 32, "category": "Training & Awareness", "name": "Annual AI security awareness program",
+    "description": "Full-year program: AI modules, monthly phishing simulations, quarterly policy refreshers. Satisfies HIPAA, SOC 2, cyber insurance training requirements.",
+    "setupPrice": { "low": 1200, "high": 3500 }, "monthlyPrice": { "low": 5, "high": 12 },
+    "deliveryModel": "Per seat/mo", "priority": "Standard",
+    "triggers": { "ir": 20, "gov": 20 }
+  },
+  {
+    "id": 33, "category": "Managed Services", "name": "AI security — SMB managed package",
+    "description": "Managed AI security for under 50 employees: continuous discovery, DNS/proxy blocking, quarterly policy review, 1 annual training session.",
+    "setupPrice": { "low": 1500, "high": 3000 }, "monthlyPrice": { "low": 800, "high": 1800 },
+    "deliveryModel": "All-in managed", "priority": "Immediate",
+    "triggers": { "gov": 20, "vis": 20 }
+  },
+  {
+    "id": 34, "category": "Managed Services", "name": "AI security — mid-market managed package",
+    "description": "Managed for 50–250 employees: discovery, AI-aware DLP, identity integration, compliance monitoring, monthly reporting, IR retainer.",
+    "setupPrice": { "low": 3000, "high": 6000 }, "monthlyPrice": { "low": 2500, "high": 5000 },
+    "deliveryModel": "All-in managed", "priority": "Immediate",
+    "triggers": { "gov": 30, "vis": 30, "data": 30 }
+  },
+  {
+    "id": 35, "category": "Managed Services", "name": "AI security — enterprise managed package",
+    "description": "Full-scale for 250+ or regulated industries: all mid-market plus dedicated vCISO, multi-framework compliance, tabletop program, board reporting.",
+    "setupPrice": { "low": 5000, "high": 12000 }, "monthlyPrice": { "low": 5000, "high": 12000 },
+    "deliveryModel": "All-in managed", "priority": "High",
+    "triggers": { "gov": 50, "vis": 50, "comp": 50 }
+  },
+  {
+    "id": 36, "category": "Managed Services", "name": "vCISO — AI security focus",
+    "description": "Fractional CISO for AI risk governance: monthly strategic advisory, board-level reporting, vendor management, regulatory liaison.",
+    "setupPrice": { "low": 1000, "high": 2500 }, "monthlyPrice": { "low": 1500, "high": 4500 },
+    "deliveryModel": "Fractional retainer", "priority": "High",
+    "triggers": { "gov": 40, "comp": 35 }
+  },
+  {
+    "id": 37, "category": "Managed Services", "name": "Managed AI compliance program",
+    "description": "Ongoing compliance management: monthly audit log review, DPA maintenance, regulatory change tracking, evidence packages for annual audits.",
+    "setupPrice": { "low": 1500, "high": 4000 }, "monthlyPrice": { "low": 800, "high": 3000 },
+    "deliveryModel": "Managed", "priority": "High",
+    "triggers": { "comp": 35 }
+  },
+  {
+    "id": 38, "category": "Managed Services", "name": "Quarterly AI security business review",
+    "description": "Executive-facing quarterly review: shadow AI inventory changes, DLP events, compliance status, training completion, recommendations.",
+    "setupPrice": null, "monthlyPrice": { "low": 400, "high": 1000 },
+    "deliveryModel": "Add-on", "priority": "Standard",
+    "triggers": { "gov": 20 }
+  }
+]

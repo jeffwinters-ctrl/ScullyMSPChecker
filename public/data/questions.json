@@ -1,0 +1,429 @@
+[
+  {
+    "id": 1,
+    "title": "Governance & Policy",
+    "tag": "PHASE 1",
+    "tagColor": "#C0392B",
+    "description": "Evaluate the organization's AI governance framework, policy maturity, and accountability structures. Strong governance is the foundation of shadow AI risk management.",
+    "auditorSteps": [
+      "Request a copy of any existing AI acceptable use policy or IT policy",
+      "Ask to see the approved software/SaaS list — verify whether AI tools appear on it",
+      "Interview the IT manager directly, not just the executive sponsor",
+      "Document who owns AI policy at this organization (if anyone)"
+    ],
+    "questions": [
+      {
+        "id": "p1q1",
+        "phaseId": 1,
+        "questionNumber": 1,
+        "text": "Does the organization have a written AI acceptable use policy?",
+        "why": "IBM found 63% of breached organizations had no AI governance policy.",
+        "category": "gov",
+        "answers": [
+          { "text": "Yes — comprehensive, signed, reviewed annually", "hint": "Strong foundation", "score": 0 },
+          { "text": "Yes — informal or not enforced", "hint": "Policy without teeth", "score": 8 },
+          { "text": "In progress — not yet in place", "hint": "Exposed in the gap", "score": 14 },
+          { "text": "No — nothing exists", "hint": "Critical gap", "score": 20 }
+        ]
+      },
+      {
+        "id": "p1q2",
+        "phaseId": 1,
+        "questionNumber": 2,
+        "text": "Is there a formal approved list of AI tools employees are allowed to use?",
+        "why": "73.8% of ChatGPT accounts in the workplace are personal accounts lacking enterprise data controls.",
+        "category": "gov",
+        "answers": [
+          { "text": "Yes — formal approved list with enterprise licensing verified", "hint": "Governed", "score": 0 },
+          { "text": "Informally — some tools known but not formally approved", "hint": "Shadow risk", "score": 8 },
+          { "text": "No list exists", "hint": "High exposure", "score": 16 },
+          { "text": "We don't know what employees are using", "hint": "No visibility", "score": 20 }
+        ]
+      },
+      {
+        "id": "p1q3",
+        "phaseId": 1,
+        "questionNumber": 3,
+        "text": "Who is accountable for AI governance at this organization?",
+        "why": "Without a named owner, AI governance gaps persist indefinitely.",
+        "category": "gov",
+        "answers": [
+          { "text": "Named individual with documented responsibilities", "hint": "Clear ownership", "score": 0 },
+          { "text": "IT team broadly — no single owner", "hint": "Diffuse accountability", "score": 8 },
+          { "text": "No one — not assigned", "hint": "Governance gap", "score": 16 },
+          { "text": "Leadership hasn't prioritized it", "hint": "Leadership blind spot", "score": 20 }
+        ]
+      },
+      {
+        "id": "p1q4",
+        "phaseId": 1,
+        "questionNumber": 4,
+        "text": "How frequently is AI policy reviewed and updated?",
+        "why": "59 new AI regulations were issued in 2024 alone. Static policies go stale in months.",
+        "category": "gov",
+        "answers": [
+          { "text": "Quarterly or more", "hint": "Proactive", "score": 0 },
+          { "text": "Annually", "hint": "Acceptable", "score": 5 },
+          { "text": "When something goes wrong — reactive only", "hint": "Behind the curve", "score": 14 },
+          { "text": "Never / no policy to review", "hint": "Critical", "score": 20 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Visibility & Discovery",
+    "tag": "PHASE 2",
+    "tagColor": "#D35400",
+    "description": "Determine how much visibility the organization has into AI tool usage across the network, endpoints, and employee workflows.",
+    "auditorSteps": [
+      "Review DNS/firewall logs for traffic to AI endpoints (openai.com, claude.ai, gemini.google.com, etc.)",
+      "Check browser extension inventory on managed devices",
+      "Review SaaS usage reports from SSO or identity provider if available",
+      "Ask employees directly what AI tools they use regularly",
+      "Check subscription invoices for AI tool spending"
+    ],
+    "questions": [
+      {
+        "id": "p2q1",
+        "phaseId": 2,
+        "questionNumber": 1,
+        "text": "Does IT have real-time visibility into which AI tools are being accessed on the network?",
+        "why": "86% of organizations have zero visibility into AI data flows.",
+        "category": "vis",
+        "answers": [
+          { "text": "Yes — dedicated AI discovery tooling active", "hint": "Full visibility", "score": 0 },
+          { "text": "Partial — not AI-specific", "hint": "Significant blind spots", "score": 8 },
+          { "text": "No — relies on self-reporting only", "hint": "No real visibility", "score": 16 },
+          { "text": "No monitoring of any kind", "hint": "Flying blind", "score": 20 }
+        ]
+      },
+      {
+        "id": "p2q2",
+        "phaseId": 2,
+        "questionNumber": 2,
+        "text": "How many AI tools does IT believe employees are actively using?",
+        "why": "Reco found companies average 269 shadow AI tools per 1,000 employees — far more than IT estimates.",
+        "category": "vis",
+        "answers": [
+          { "text": "Fewer than 5 — all approved and accounted for", "hint": "Possibly underestimating", "score": 2 },
+          { "text": "5–20 — mix of approved and shadow", "hint": "Moderate exposure", "score": 8 },
+          { "text": "We genuinely don't know", "hint": "High risk", "score": 16 },
+          { "text": "More than 20 or can't quantify", "hint": "Critical exposure", "score": 20 }
+        ]
+      },
+      {
+        "id": "p2q3",
+        "phaseId": 2,
+        "questionNumber": 3,
+        "text": "Are personal devices (BYOD) used for work, and do they access AI tools?",
+        "why": "Personal devices are invisible to corporate monitoring.",
+        "category": "vis",
+        "answers": [
+          { "text": "No BYOD — all work on managed devices", "hint": "Controlled", "score": 0 },
+          { "text": "BYOD with MDM enrolled", "hint": "Managed risk", "score": 6 },
+          { "text": "BYOD common — no MDM, no visibility", "hint": "Significant blind spot", "score": 15 },
+          { "text": "Most work on personal devices with no oversight", "hint": "Critical", "score": 20 }
+        ]
+      },
+      {
+        "id": "p2q4",
+        "phaseId": 2,
+        "questionNumber": 4,
+        "text": "Have employees ever been asked directly what AI tools they use for work?",
+        "why": "A simple survey typically surfaces 3–5x more tools than IT has on record.",
+        "category": "vis",
+        "answers": [
+          { "text": "Yes — formal survey in last 6 months", "hint": "Proactive", "score": 0 },
+          { "text": "Informally discussed — no systematic survey", "hint": "Partial picture", "score": 8 },
+          { "text": "Never asked", "hint": "Unknown exposure", "score": 14 },
+          { "text": "No — and employees would be reluctant to disclose", "hint": "Cultural barrier", "score": 20 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Data Security & DLP",
+    "tag": "PHASE 3",
+    "tagColor": "#2E86C1",
+    "description": "Assess whether technical controls exist to prevent sensitive data from being submitted to AI tools, and whether the organization can detect when it happens.",
+    "auditorSteps": [
+      "Review DLP configuration — check whether AI tool domains are in blocking/alerting rules",
+      "Test: attempt to paste a sample sensitive document into ChatGPT from a company device",
+      "Verify whether enterprise vs. consumer AI accounts are in use",
+      "Check source code repositories for AI coding tool integrations and their data policies"
+    ],
+    "questions": [
+      {
+        "id": "p3q1",
+        "phaseId": 3,
+        "questionNumber": 1,
+        "text": "Has the organization deployed Data Loss Prevention (DLP) configured for AI submissions?",
+        "why": "Only 17% of companies have technology to block or scan uploads to public AI tools.",
+        "category": "data",
+        "answers": [
+          { "text": "Yes — AI-specific DLP active", "hint": "Best in class", "score": 0 },
+          { "text": "Traditional DLP exists but not configured for AI", "hint": "Major configuration gap", "score": 10 },
+          { "text": "Guidelines only — no technical controls", "hint": "Policy without enforcement", "score": 16 },
+          { "text": "No DLP of any kind", "hint": "Critical", "score": 20 }
+        ]
+      },
+      {
+        "id": "p3q2",
+        "phaseId": 3,
+        "questionNumber": 2,
+        "text": "What types of data have employees submitted to AI tools?",
+        "why": "75% of shadow AI users share sensitive information. 27.4% of corporate AI data is now classified as sensitive.",
+        "category": "data",
+        "answers": [
+          { "text": "Only non-sensitive", "hint": "Low data risk", "score": 2 },
+          { "text": "Internal documents, strategies — nothing regulated", "hint": "IP exposure risk", "score": 8 },
+          { "text": "Customer data, financial records, HR files", "hint": "High compliance risk", "score": 18 },
+          { "text": "Unknown — no way to determine", "hint": "No visibility = high risk", "score": 20 }
+        ]
+      },
+      {
+        "id": "p3q3",
+        "phaseId": 3,
+        "questionNumber": 3,
+        "text": "Are employees using enterprise/business AI accounts or personal/consumer accounts?",
+        "why": "Consumer accounts lack the data processing agreements that enterprise accounts provide.",
+        "category": "data",
+        "answers": [
+          { "text": "Enterprise accounts only — DPAs in place", "hint": "Data governed", "score": 0 },
+          { "text": "Mix of enterprise and consumer", "hint": "Inconsistent protection", "score": 10 },
+          { "text": "Primarily consumer accounts", "hint": "Data likely in training models", "score": 16 },
+          { "text": "Unknown", "hint": "Critical gap", "score": 20 }
+        ]
+      },
+      {
+        "id": "p3q4",
+        "phaseId": 3,
+        "questionNumber": 4,
+        "text": "If a sensitive file was uploaded to an AI tool last week, could the organization identify it?",
+        "why": "Once data enters a public AI system, it cannot be retrieved. Detection speed is critical.",
+        "category": "data",
+        "answers": [
+          { "text": "Yes — audit logs and DLP alerts capture it within hours", "hint": "Incident ready", "score": 0 },
+          { "text": "Possibly — if on managed device with logging", "hint": "Partial detection", "score": 8 },
+          { "text": "No — no AI interaction logging", "hint": "No detection capability", "score": 16 },
+          { "text": "No — and couldn't determine what was in the file", "hint": "Critical blind spot", "score": 20 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Compliance & Regulatory",
+    "tag": "PHASE 4",
+    "tagColor": "#117A65",
+    "description": "Evaluate the organization's regulatory exposure related to AI tool usage and determine whether current compliance practices address shadow AI risks.",
+    "auditorSteps": [
+      "Identify applicable frameworks: HIPAA, GDPR, CCPA, SOX, GLBA, state AI laws",
+      "Request most recent compliance audit or assessment report",
+      "Ask whether AI tool usage has ever been included in a compliance review",
+      "Review data processing agreements for any AI vendors currently in use"
+    ],
+    "questions": [
+      {
+        "id": "p4q1",
+        "phaseId": 4,
+        "questionNumber": 1,
+        "text": "Which regulatory frameworks does this organization fall under?",
+        "why": "GDPR fines reach 4% of global revenue. HIPAA violations up to $2M per violation type.",
+        "category": "comp",
+        "answers": [
+          { "text": "None requiring data processing records", "hint": "Lower regulatory exposure", "score": 2 },
+          { "text": "CCPA/state privacy laws only", "hint": "Moderate exposure", "score": 8 },
+          { "text": "SOX, GLBA, or financial regulations", "hint": "High audit exposure", "score": 14 },
+          { "text": "HIPAA and/or GDPR", "hint": "Critical AI compliance risk", "score": 20 }
+        ]
+      },
+      {
+        "id": "p4q2",
+        "phaseId": 4,
+        "questionNumber": 2,
+        "text": "Has the organization completed a formal AI regulatory exposure assessment?",
+        "why": "59 new AI regulations in 2024. Most organizations have never mapped AI usage to regulatory requirements.",
+        "category": "comp",
+        "answers": [
+          { "text": "Yes — formal assessment in last 12 months", "hint": "Proactive", "score": 0 },
+          { "text": "General awareness but no formal assessment", "hint": "Regulatory lag", "score": 8 },
+          { "text": "No — AI not included in any compliance review", "hint": "High exposure", "score": 16 },
+          { "text": "Not aware of AI-specific regulatory requirements", "hint": "Critical blind spot", "score": 20 }
+        ]
+      },
+      {
+        "id": "p4q3",
+        "phaseId": 4,
+        "questionNumber": 3,
+        "text": "If a regulator asked today for a log of all AI interactions involving customer or patient data in the past 90 days, could the organization produce it?",
+        "why": "GDPR Article 30 and HIPAA both require audit trails for data processing. Shadow AI makes this impossible.",
+        "category": "comp",
+        "answers": [
+          { "text": "Yes — complete auditable logs exist, producible within 24 hours", "hint": "Audit ready", "score": 0 },
+          { "text": "Partially — incomplete logs", "hint": "Compliance gap", "score": 8 },
+          { "text": "No — AI interactions not logged", "hint": "Regulatory failure", "score": 16 },
+          { "text": "No — never considered this requirement", "hint": "Critical exposure", "score": 20 }
+        ]
+      },
+      {
+        "id": "p4q4",
+        "phaseId": 4,
+        "questionNumber": 4,
+        "text": "Do data processing agreements (DPAs) exist for all AI tools in use?",
+        "why": "Without a DPA, organizations cannot demonstrate lawful processing to regulators.",
+        "category": "comp",
+        "answers": [
+          { "text": "Yes — DPA/BAA in place for all approved AI tools", "hint": "Legally covered", "score": 0 },
+          { "text": "DPAs exist for some tools — not all", "hint": "Partial coverage", "score": 8 },
+          { "text": "No DPAs for any AI tools", "hint": "High legal exposure", "score": 16 },
+          { "text": "Unknown — DPAs never discussed for AI tools", "hint": "Critical legal risk", "score": 20 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Incident Response",
+    "tag": "PHASE 5",
+    "tagColor": "#8E44AD",
+    "description": "Determine whether the organization can detect, respond to, and recover from a shadow AI data exposure event.",
+    "auditorSteps": [
+      "Request the IR plan and check whether AI data exposure scenarios are included",
+      "Ask who gets notified first if a data breach is suspected — and whether it has been tested",
+      "Verify whether cyber insurance covers shadow AI-related incidents",
+      "Check whether a breach notification process is mapped to applicable regulations"
+    ],
+    "questions": [
+      {
+        "id": "p5q1",
+        "phaseId": 5,
+        "questionNumber": 1,
+        "text": "Does the organization have a documented incident response plan covering AI data exposure?",
+        "why": "IBM found shadow AI breaches take longer to detect — 247 days vs. the 241-day average.",
+        "category": "ir",
+        "answers": [
+          { "text": "Yes — IR plan includes AI-specific scenarios, tested in last 12 months", "hint": "Incident ready", "score": 0 },
+          { "text": "IR plan exists but doesn't cover AI", "hint": "Coverage gap", "score": 8 },
+          { "text": "General IR plan only — never applied to AI", "hint": "Not prepared", "score": 14 },
+          { "text": "No incident response plan of any kind", "hint": "Critical", "score": 20 }
+        ]
+      },
+      {
+        "id": "p5q2",
+        "phaseId": 5,
+        "questionNumber": 2,
+        "text": "If an employee admitted submitting customer data to ChatGPT last month, what would happen next?",
+        "why": "Without a defined process, organizations improvise and miss regulatory notification deadlines.",
+        "category": "ir",
+        "answers": [
+          { "text": "Defined escalation path within documented timeframes", "hint": "Process exists", "score": 0 },
+          { "text": "IT would investigate but process is informal", "hint": "Ad hoc response", "score": 8 },
+          { "text": "Unclear — would figure it out as we go", "hint": "No process", "score": 14 },
+          { "text": "No idea what we would do", "hint": "Critical unpreparedness", "score": 20 }
+        ]
+      },
+      {
+        "id": "p5q3",
+        "phaseId": 5,
+        "questionNumber": 3,
+        "text": "Does cyber insurance coverage include shadow AI incidents?",
+        "why": "Many legacy cyber insurance policies are adding AI exclusions.",
+        "category": "ir",
+        "answers": [
+          { "text": "Yes — explicitly covers AI, verified with broker in last 12 months", "hint": "Covered", "score": 0 },
+          { "text": "Standard cyber policy — AI coverage not specifically verified", "hint": "Potential gap", "score": 8 },
+          { "text": "Cyber insurance exists but AI coverage unknown or excluded", "hint": "Coverage gap", "score": 14 },
+          { "text": "No cyber insurance", "hint": "Critical financial risk", "score": 20 }
+        ]
+      },
+      {
+        "id": "p5q4",
+        "phaseId": 5,
+        "questionNumber": 4,
+        "text": "Has the organization ever conducted a tabletop exercise including a shadow AI breach scenario?",
+        "why": "Organizations that test incident response save nearly $900K per incident compared to those that don't.",
+        "category": "ir",
+        "answers": [
+          { "text": "Yes — AI scenario in tabletop in last 12 months", "hint": "Tested and ready", "score": 0 },
+          { "text": "Tabletops done but AI scenario not included", "hint": "Gap in testing", "score": 6 },
+          { "text": "No tabletop exercises of any kind", "hint": "Untested", "score": 14 },
+          { "text": "Not familiar with tabletop exercises", "hint": "No preparedness culture", "score": 20 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Culture & Training",
+    "tag": "PHASE 6",
+    "tagColor": "#1E8449",
+    "description": "Assess the human side of shadow AI risk: employee awareness, manager behavior, reporting culture, and whether the organization provides legitimate alternatives.",
+    "auditorSteps": [
+      "Ask how employees learned about the AI policy — email, training, onboarding?",
+      "Ask a manager: \"Have you ever told a direct report it was OK to use an AI tool that IT hasn't approved?\"",
+      "Ask employees: \"What would happen if you used a non-approved AI tool?\" — gauge awareness of consequences",
+      "Review security awareness training completion rates from the last 12 months"
+    ],
+    "questions": [
+      {
+        "id": "p6q1",
+        "phaseId": 6,
+        "questionNumber": 1,
+        "text": "Have employees received specific training on shadow AI risks — beyond general security awareness?",
+        "why": "UpGuard found employees are MORE likely to use shadow AI tools the more confident they feel about AI security.",
+        "category": "ir",
+        "answers": [
+          { "text": "Yes — dedicated AI training, updated annually, with completion tracking", "hint": "Well prepared", "score": 0 },
+          { "text": "AI risks briefly in general security training", "hint": "Insufficient coverage", "score": 8 },
+          { "text": "No AI-specific training delivered", "hint": "Training gap", "score": 14 },
+          { "text": "No security awareness training of any kind", "hint": "Critical — no baseline", "score": 20 }
+        ]
+      },
+      {
+        "id": "p6q2",
+        "phaseId": 6,
+        "questionNumber": 2,
+        "text": "Do managers actively discourage unapproved AI tool use, or do they informally encourage it?",
+        "why": "Cybernews found 57% of employees using shadow AI report that their direct managers are aware of and support the behavior.",
+        "category": "ir",
+        "answers": [
+          { "text": "Actively discouraged — managers reinforce policy and escalate violations", "hint": "Culture of compliance", "score": 0 },
+          { "text": "Neutral — not discussed", "hint": "Policy vacuum", "score": 8 },
+          { "text": "Informally encouraged — managers overlook it for productivity", "hint": "Cultural risk", "score": 16 },
+          { "text": "Actively encouraged — managers recommend specific unapproved tools", "hint": "Top-down shadow AI", "score": 20 }
+        ]
+      },
+      {
+        "id": "p6q3",
+        "phaseId": 6,
+        "questionNumber": 3,
+        "text": "If an employee discovered a coworker using an unapproved AI tool with client data, what would they do?",
+        "why": "Psychological safety around reporting is a key indicator of whether shadow AI policies will be followed.",
+        "category": "ir",
+        "answers": [
+          { "text": "Report it — clear channel exists and employees feel safe", "hint": "Reporting culture", "score": 0 },
+          { "text": "Probably say something informally", "hint": "No formal process", "score": 6 },
+          { "text": "Nothing — unclear what to do or worried about repercussions", "hint": "Suppressed reporting", "score": 14 },
+          { "text": "Nothing — no awareness this would be a problem", "hint": "No risk awareness", "score": 20 }
+        ]
+      },
+      {
+        "id": "p6q4",
+        "phaseId": 6,
+        "questionNumber": 4,
+        "text": "Does the organization provide employees with sufficient approved AI tools to do their jobs effectively?",
+        "why": "Udacity found 45% of companies don't pay for any AI tools. Employees denied tools will find their own.",
+        "category": "ir",
+        "answers": [
+          { "text": "Yes — approved AI tools provided, sufficient, regularly updated", "hint": "Need met legitimately", "score": 0 },
+          { "text": "Some tools but frequently insufficient for employee needs", "hint": "Productivity gap driving shadow AI", "score": 8 },
+          { "text": "No approved tools — employees use whatever they find", "hint": "Organization is creating shadow AI", "score": 16 },
+          { "text": "Leadership hasn't considered this — no AI tool budget", "hint": "Critical cultural gap", "score": 20 }
+        ]
+      }
+    ]
+  }
+]
